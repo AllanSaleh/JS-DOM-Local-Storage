@@ -17,5 +17,7 @@ form.addEventListener("submit", (event)=> {
         bio: bio.value,
     }
 
-    localStorage.setItem('user', JSON.stringify(user))
+    localStorage.setItem('user', JSON.stringify(user));
+
+    window.location.href = "profile.html"; //redirect the user to the profile page
 })

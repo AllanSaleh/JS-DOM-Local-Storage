@@ -10,7 +10,9 @@ form.addEventListener("submit", (event)=> {
         myUser[field.id] = field.value;
     })
 
-    localStorage.setItem('user', JSON.stringify(myUser));
+    localStorage.setItem('user', JSON.stringify(myUser)); //serialize the object to JSON
+
+    window.location.href = "profile.html"; //redirect the user to the profile page
 });
 
 //Inclass assignment
